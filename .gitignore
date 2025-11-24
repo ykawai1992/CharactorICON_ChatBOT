@@ -1,6 +1,10 @@
-/ c*.png
-/ Gemini*.png
-/ Tkinter_test.py
-/ Tkinter_test1.py
-/ Tkinter_test2*.py
-/ .env
+# PNGファイル (cで始まるものとGeminiで始まるもの)
+/c*.png
+/Gemini*.png
+
+# Tkinterのテスト用Pythonファイル (Tkinter_testで始まるもの)
+/Tkinter_test1.py
+/Tkinter_test2*.py
+
+# 環境変数ファイル
+/.env
